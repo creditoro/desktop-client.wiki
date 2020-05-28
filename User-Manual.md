@@ -1,12 +1,12 @@
 ## Brug af applikationen
 ### Søg efter produktioner og kanaler
-Når man kører programmet, starter man på [forsiden](https://gyazo.com/50b4e9502c302ed0ee02c319bac26cf6). Her har man mulighed for at søge efter produktioner eller kanaler ved hjælp af søgefeltet i midten af skærmen, samt at vælge om det er en produktion eller en kanal man vil søge efter i choiceboksen til højre.  
+Når man kører programmet, starter man på [forsiden](https://gyazo.com/50b4e9502c302ed0ee02c319bac26cf6). Her har man mulighed for at søge efter produktioner eller kanaler ved hjælp af søgefeltet i midten af skærmen. Choiceboksen til højre tillader en at vælge mellem at søge efter en produktion eller en kanal.
 
 Man kan også, hvis man ikke har noget at søge efter, trykke på 'burgermenuen' i øverste venstre hjørne. Dette giver  [denne sidemenu](https://gyazo.com/ad2b055dd4423d04910e019d405d9a9e), hvor man kan trykke på enten kanaler eller programmer.  
 
-Hvis man trykker på programmer, kommer man frem til [dette view](https://gyazo.com/d263922a90fe7a7eea5759d58468ff78). Her ser man en scrollbar liste, med alle programmer i programmet. Der er mulighed for at søge i programmerne, både efter bogstav og søgekritierie i søgefeltet. Ydermere er det muligt at sortere programmerne i alfabetisk og omvendt alfabetisk rækkefølge.  
+Hvis man trykker på programmer, kommer man frem til [dette view](https://gyazo.com/d263922a90fe7a7eea5759d58468ff78). Her ser man en scrollbar liste, med alle programmer i systemet. Der er mulighed for at søge i programmerne, både efter bogstav og søgekritierie i søgefeltet. Ydermere er det muligt at sortere programmerne i alfabetisk og omvendt alfabetisk rækkefølge.  
 
-Hvis man har lyst til at se krediteringerne for et program, kan man trykke på disse. Dette tager en videre til [dette view](https://gyazo.com/cfc571ef2349c99ed2c36b9a9fe6442b).
+Hvis man har lyst til at se krediteringerne for et program, kan man trykke på et program. Dette tager en videre til [dette view](https://gyazo.com/cfc571ef2349c99ed2c36b9a9fe6442b).
 
 ### Log ind for flere funktioner
 Hvis man har lyst til at logge ind for at tilføje, opdatere eller slette en kreditering, kan man trykke på logoet i øverste venstre hjørne. Man kommer nu tilbage på forsiden hvor man i øverste højre hjørne har mulighed for at trykke på en 'log ind' knap. Dette bringer en videre til [dette view](https://gyazo.com/0df8156d084972925532141a6d61bbe5). Hvis man bruger kontooplysningerne: _*string@string.dk*_ og _*string*_ kan man logge ind som systemadministrator.  
